@@ -67,16 +67,23 @@ const projects = [
   {
     name: "Octavius",
     category: "Hardware | 1st - Huawei OMNI Live Challenge @ Hack the North ‘26",
-    description: "Wearable robotic arm with voice and vision controls, built from cardboard, popsicle sticks, and servos.",
+    description: "wearable robotic arm with voice and vision controls, built from cardboard, popsicle sticks, and servos.",
     technology: "Python, C++, Raspberry Pi, Arduino",
     href: "https://github.com/savcode066/octavius",
   },
   {
     name: "Vantage",
     category: "Software | National Finalist @ FBLC ’26",
-    description: "A community-focused discovery tool to help users find, rate, and support local small businesses.",
+    description: "community-focused discovery tool to help users find, rate, and support local small businesses.",
     technology: "Typescript, React, Python",
     href: "https://github.com/crackle2k/vantage",
+  },
+  {
+    name: "Evaluating Navigation Policies Under Controlled Variations in Perpendicular Stream Crossing",
+    category: "Research | NewinML @ NeurIPS ’26",
+    description: "perpendicular stream crossing benchmark",
+    technology: "Python",
+    href: "https://github.com/richardliuu/Evaluating-Navigation-Policies-Under-Controlled-Variations-in-Perpendicular-Stream-Crossing",
   },
 ];
 
@@ -145,7 +152,7 @@ export function App() {
           <h2 id="other-title">other</h2>
           <ul className="other-list">
             <li>air cadet of 3 years, currently a FSgt</li>
-            <li>co-author of a paper at NewInML @ Neurips '26</li>
+            <li>First co-author of a paper at AAAI '27</li>
             <li>always looking for highschool internships 👀</li>
             <li>feel free contact me through linkedin or X</li>
           </ul>
